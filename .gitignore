@@ -4,3 +4,5 @@ __pycache__/
 data/
 assessment.pdf
 src/explore*.py
+docs/findings.md
+src/make_report.py

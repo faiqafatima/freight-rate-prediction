@@ -1,4 +1,4 @@
-# Freight Rate Prediction
+﻿# Freight Rate Prediction
 
 Predicts the posted rate of freight loads (Spotter ML Engineer assessment).
 
@@ -18,7 +18,6 @@ Hold-out results (Sep-Oct 2025):
 | Log rate                           | $145.8 | 6.2%  |
 | Rate per mile (final)              | $129.2 | 5.6%  |
 
-More notes are in `docs/findings.md`.
 
 ## Run
 
